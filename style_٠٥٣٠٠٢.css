@@ -1,0 +1,193 @@
+.nav{
+    background-color: blanchedalmond;
+    box-shadow: -3px 6px 30px black;
+    margin: 20px;
+    text-align: center;
+    position:sticky;
+    top:3px;
+    z-index: 100000000000000;
+}
+.nav ul li{
+    display: inline-block;
+    margin-left: 60px;
+   padding: 10px;
+   
+
+}
+.nav ul li a{
+    text-decoration: none;
+    font-size: xx-large;
+    color: rgb(72, 12, 12);
+}
+.nav ul li:hover{
+    transition: 0.5s;
+    margin-left: 55px;
+   padding: 5px;
+   
+}
+.nav ul li a:hover{
+    transition: 0.5s;
+    font-size: x-large;
+    color: rgb(216, 57, 57);
+}
+.head{
+    display: flex;
+    box-shadow: -3px 6px 30px black;
+    margin: 20px;
+}
+.head .div1{
+    width: 10%;
+    margin: 10px;
+    margin-right: 50px;
+    background-color: rgb(206, 146, 146);
+    box-shadow: -3px 6px 30px black;
+    display: flex;
+}
+.head .div1 ol li{
+    font-size: x-large;
+    color: rgb(72, 12, 12);
+    margin-top: 60px;
+}
+
+.head .div1 ol li a{
+    text-decoration: none;
+    font-size:x-large;
+    color: rgb(72, 12, 12);
+}
+.head .div2{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+.head .div2 img{
+    width: 80%;
+    box-shadow: -3px 6px 30px black;
+    margin: 10px;
+}
+.head .div3{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    background-color: rgb(206, 146, 146);
+    box-shadow: -3px 6px 30px black;
+}
+.head .div3 img{
+    width: 30%;
+    border-radius: 50%;
+}
+.head .div3 p{
+    direction: ltr;
+    text-align: justify;
+    font-size: x-large;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 15px;
+    color: rgb(72, 12, 12);
+    font-weight: 500;
+}
+
+.image {
+    display: flex;
+    box-shadow: -3px 6px 30px black;
+    margin: 20px;
+    overflow: auto;
+    background-color: rgb(0, 0, 0,0.50);
+}
+.image img{
+    width: 30%;
+    box-shadow: -3px 6px 30px rgb(252, 209, 209);
+    margin: 10px;
+    border-radius: 20%;
+    border: 2px solid brown;
+}
+.image img:hover{
+    width: 35%;
+    box-shadow: -7px 12px 10px rgb(236, 152, 152);
+  
+   transition: 0.5s;
+    border: 10px solid rgb(75, 6, 6);
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: -3px 6px 30px black;
+    margin: 20px;
+    background-image: url(image/logo2.png);
+    background-size: 1%;
+    position: relative;
+
+}
+.footer::after{
+    content: "";
+position: absolute;
+top:0;
+bottom: 0;
+right: 0;
+left: 0;
+background-color: rgb(0, 0, 0,0.30);
+}
+.footer h1{
+    color:black;
+    font-size:xx-large;
+    
+    z-index: 10000;
+}
+.footer div{
+    box-shadow: -3px 6px 30px rgb(252, 209, 209);
+    z-index: 1000;
+}
+.footer div table tr td label{
+    font-size:xx-large;
+    margin: 30px;
+
+    
+}
+.footer div table tr td{
+text-align: center;
+}
+.footer div table tr td input{
+    font-size:x-large;
+ border: 2px dotted brown;
+    color: brown;
+    width: 80%;
+    margin: 10px;
+    height: 30px;
+    
+}
+.footer div table tr td .in{
+    
+    
+       width: 20%;
+       margin: 0;
+       height: 20px;
+    
+}
+.footer div table tr td .in2{
+    
+    font-size: x-large;
+    width: 20%;
+    margin: 0;
+    height: 20px;
+ 
+}
+.footer div table tr td button{
+    font-size:x-large;
+ border: 2px dotted brown;
+    color: brown;
+    width: 80%;
+    margin: 10px;
+    height: 30px;}
+
+    .footer .div2{
+        color: rgb(0, 0, 0);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: -3px 6px 30px rgb(252, 209, 209);
+        z-index: 1000;
+padding: 10px;
+    }

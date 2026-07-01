@@ -1,0 +1,322 @@
+body{
+    margin: 0;
+    background-color: rgb(29, 25, 25);
+}
+.up{
+    z-index: 2000;
+    position: fixed;
+    bottom: 10px;
+    right: 10;
+    
+    border-radius: 50%;
+    background-color: rgb(195, 205, 5);
+    padding: 20px;
+}
+.up a{
+    
+    color: white;
+    font-weight: bold;
+    font-size: xx-large;
+    text-decoration: none;
+}
+
+.conect{
+   
+    display:flex;
+    flex-wrap: nowrap;
+    gap:30px;
+    justify-content: center;
+}
+.conect img{
+    z-index: 1000;
+    width: 30px;
+    height: 30px;
+    
+  
+}
+.conect h6{
+    margin: 0;
+    color:white;
+    z-index: 100;
+    font-style: italic;
+    font-family:'Times New Roman', Times, serif ;
+    font-size: 20px;
+}
+.nav  {
+      display:flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    height:50px;
+background-color: rgba(228, 202, 52, 0.525);
+align-items: center;
+z-index: 101;
+position: sticky;
+top:5px;
+box-shadow: 3px 3px 10px white;
+
+}
+
+.nav p{
+    color:white;
+    font-size: x-large;
+    border:2px rgb(241, 234, 104) solid;
+    border-radius: 20;
+    padding:2px 20px;
+   
+    
+}
+.nav p:hover{
+    color:rgb(232, 237, 79);
+    border:2px rgb(244, 244, 240) solid;
+    padding:4px 22px;
+   cursor: pointer;
+   background-color: rgba(0, 0, 0, 0.354);
+    transition: 0.5s;
+}
+.nav ul {
+    width:50%;
+    display:flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    z-index: 101;
+}
+.nav ul li{
+padding: 10px;
+}
+.nav ul li,.nav ul li a{
+    display: inline;
+    text-decoration: none;
+    color:white;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+.nav ul li:hover{
+ 
+box-shadow: 3px 3px 5px black;
+    transition: 0.5s;
+}
+
+.nav h3{
+    color: white;
+    z-index:100;
+    font-size: xx-large;
+    font-family: fantasy;
+    width:20%;
+    text-align: left;
+}
+.sec1{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(img/hero-bg.jpg);
+    background-size: 100vw 100dvh;
+    background-attachment: fixed;
+     margin: 0;
+    position: absolute;
+    top:0;
+
+}
+.sec1::before{
+    background-color: rgba(0, 0, 0, 0.60);
+    content: " ";
+position: absolute;
+top:0;
+bottom: 0;
+right:0;
+left: 0;
+
+}
+.sec1 .title{
+    font-size: xx-large;
+    position: absolute;
+    bottom: 200px;
+z-index:101;
+color:white;
+font-family: serif;
+font-weight: 700;
+}
+.sec1 p span{
+    
+    font-weight: bold;
+    color:rgb(244, 229, 61);
+}
+.sec1 .par{
+    font-size:x-large;
+    position: absolute;
+    bottom: 160px;
+z-index:101;
+color:white;
+font-family: serif;
+font-weight: 700;
+}
+.sec2{
+ width: 100vw;
+ 
+margin-top: 80vh ;
+    background-image: url(img/about-bg.jpg);
+    background-size: 100vw 100dvh;
+    background-attachment: fixed;
+     display:flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+
+}
+.sec2::before{
+    background-color: rgba(0, 0, 0, 0.60);
+    content: " ";
+position: absolute;
+top:0;
+bottom: 0;
+right:0;
+left: 0;
+
+}
+
+.sec2 img{
+    width: 40%;
+    z-index: 102;
+    border: 4px solid rgba(193, 191, 168, 0.361);
+}
+.sec2 .sec2_par{
+    width: 40%;
+    z-index: 102;
+    color:white;
+    direction: ltr;
+    text-align: justify;
+}
+
+
+.sec3{
+    position: relative;
+    bottom: 0;
+}
+.sec3 img{
+    height:100%;
+    width:100%; 
+}
+.sec3 .sec3_par{
+    
+    direction: ltr;
+    position: absolute;
+    left:0;
+    top:30%;
+    width: 40%;
+    color:white;
+    z-index: 103;
+
+}
+.sec4{
+
+    background-color: rgb(29, 25, 25);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    padding: 30px;
+}
+.sec4 img{
+    height:100%;
+    width: 60%;
+}
+
+.sec4 .sec4_par{
+   
+    direction: ltr;
+    
+    width: 40%;
+    color:white;
+    z-index: 103;
+
+}
+.sec5,.sec7{
+    background-color: rgb(29, 25, 25);
+     display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    
+}
+.sec5 img,.sec7 div{
+width: 30%;
+}
+.sec5 img:hover{
+    transition: 0.5s;
+width: 28%;
+box-shadow: 3px 3px 10px white;
+}
+.sec6 {
+     background-color: rgb(29, 25, 25);
+     display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    height:100vh;
+    overflow: auto;
+}
+.sec6 div{
+    direction: rtl;
+    width:30%;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+background-color: beige;
+align-items: center;
+margin:10px;
+}
+.sec6 div img{
+    width: 100%;
+    height: 50%;
+}
+.sec6 div img:hover{
+    transition: 0.5s;
+    width: 95%;
+    height: 45%;
+}
+.sec7 {
+    position: relative;
+     
+    height:100vh;
+}
+.sec7 div img{
+    width: 100%;
+    height:100%;
+  border-radius: 20px ;
+     
+    border: 4px solid rgba(193, 191, 168, 0.361);
+}
+
+
+.sec7 div {
+    position: relative;
+     border-radius: 20px ;
+     
+    border: 4px solid rgba(193, 191, 168, 0.361);
+}
+.sec7 div p{
+    position: absolute;
+    top:0;
+     margin: 0;
+    height:100%;
+    background-color: rgba(10, 10, 10, 0.641);
+    width: 100%;
+    text-align: center;
+    color:white;
+    font-size:xx-large;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+      border-radius: 20px ;
+     
+    border: 4px solid rgba(193, 191, 168, 0.361);
+
+}
+
+.sec7 div p:hover{
+   transition: 0.8s;
+  
+    visibility: hidden;
+   
+
+}
